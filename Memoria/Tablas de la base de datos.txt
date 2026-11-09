@@ -1,0 +1,18 @@
+LAS TABLAS NO ESTÁN RELACIONADAS
+
+usuarios:
+Mínimo=
+-id*auto
+-nombre de usuario, varchar (32)
+-contraseña, varchar(256)
+-email, varchar(64) primary key, unique
+
+
+plantas:
+Mínimo=
+-id*auto primary key
+-nombre, varchar(64)
+-descripción, varchar(2048)
+-foto, varchar(128)
+-estrellas int
+-humedad int

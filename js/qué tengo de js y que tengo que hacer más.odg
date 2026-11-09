@@ -1,0 +1,9 @@
+-Validar datos de las form antes de mandarlos así podemos decirle al usuario que falla antes de mandarselo a la parte servidor
+-El index puede tener o no una redirección automatica, prefiero dejarlo sin redirección por ahora.
+-Inicio de sesión solo hace falta coger nombre y contraseña, si lo hago con php quizá pueda mandarle algo con la url para indicar 
+que no he iniciado la sesión, otra solución es crear html que indique que hay errores  en nombre y contraseña. Otra forma sería volver
+a tirar de fetch
+-para implementar los cambios de botones puedo añadir yo a mano una variable login boolean para comprobar.
+
+SI SOBRA TIEMPO HAY QUE HACER UN SIDEBOARD ORIENTATIVO QUE SE REPLIEGA, TAMBIÉN SI SOBRA TIEMPO PUEDO AÑADIR
+PEQUEÑAS ANIMACIONES EN SITIOS PARA DARLE DINAMISMO Y UNA SENSACIÓN MODERNA.

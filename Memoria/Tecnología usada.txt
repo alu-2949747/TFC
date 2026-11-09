@@ -1,0 +1,11 @@
+Front end: JavaScript
+Back end: PHP
+Lenguaje de hojas de estilo: CSS
+Base de datos: MariaDB(Dado que voy a usar XAMPP y esta es la que viene por defecto. No hay cambio en las ejecuciones)
+
+
+¿Por qué?
+He decidido usar estás tecnologías porque son más familiares para mi, centro mi proyecto más en una aplicación sencilla con 
+todas las partes independientes de terceros, eso lo hace sencillo pero robusto a la hora de romperse.
+También quiero mostrar mi compresión respecto a todos los aspecto sobre los 2 cursos del ciclo "Desarrollo de aplicaciones web" o 
+al menos de las más esenciales.

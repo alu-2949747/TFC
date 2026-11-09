@@ -1,0 +1,16 @@
+Seguridad utilizada en la web
+
+
+-password hash
+
+
+-password verify
+
+
+-Base de datos: inyección de código
+
+
+-Robo de sesión y cookies
+
+
+-No usar js como validador de datos o acciones

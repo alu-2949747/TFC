@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rincón herbaceo</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/registrocript.js" defer></script>
+</head>
+<body>
+    <header>
+    <nav>
+        <a id="logotipop" href="main.html"><img src="assets/placeholderlogoprincipal.png" alt="saltar a inicio" width="100px" height="100px"></a>
+        <ul id="botonesnav">
+            <a href="iniciosesion.html"><li>inicio de sesión</li></a>
+            <a href="https://www.germigarden.com/es/" target="_blank"><li>comprar</li></a>
+            <a href="contacto.html"><li>contacto</li></a>
+        </ul>
+    </nav>
+    </header>
+    <main id="formulario">
+        <article>
+            <h1>Esta es la página de registro</h1>
+
+            <form action="POST">
+                <label for="nombre">nombre de usuario</label>
+                <input type="text" name="nombre">
+                <br>
+                <label for="contrasena">contraseña</label>
+                <input type="password" name="contrasena">
+                <br>
+                <label for="mail">Email</label>
+                <input type="email" name="mail" id="mmail">
+                <p id="errorm"></p>
+                <br>
+                <input type="submit" id="envio">
+            </form>
+        </article>
+    </main>
+    <footer class="pie"><h3>Aquí va el pie</h3></footer>
+</body>
+</html>
