@@ -1,0 +1,5 @@
+Usaré git
+
+Usaré GitHub
+
+Función y objetivo: Hacer un historial de los cambios del código y otros archivos de documentación. 

@@ -4,4 +4,4 @@ de js.
 
 Para evitar problemas voy a hacer una copia de todo el proyecto para evitar añadir código que luego de bug o problemas.
 
-Lo idóneo sería utilizar algún tipo de control de versiones, algo muy utilizado en entornos de trabajo de proyecto entre más de una persona, ayuda a compartir código y actualizarlo, además de poder mantener y ver las versiones del código de forma más cómoda. Yo no lo voy a utilizar porque hago este proyecto solo, me supondría una carga de trabajo, más que una ventaja.
+Lo idóneo sería utilizar algún tipo de control de versiones, algo muy utilizado en entornos de trabajo de proyecto entre más de una persona, ayuda a compartir código y actualizarlo, además de poder mantener y ver las versiones del código de forma más cómoda.
