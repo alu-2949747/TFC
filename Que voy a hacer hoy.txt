@@ -1,9 +1,9 @@
-De ayer:Quiero intentar acabar todo el apartado js para poder intentar hacer pruebas que implique solo código html y js.
-Me inventaré los datos con json64 a mano para simular que hemos recibido los fetch, evidentemente los fetch no funcionarán.
+De ayer:Ver que me falta de js y terminarlo. Seguir con la documentación. 
 
 Cosa que hacer hoy:
-Ver que me falta de js y terminarlo. Seguir con la documentación. 
+hacer todo lo que pueda php, si termino empezar a crear la máquina virtual para probar todo bien.
+He encontrado un problema aon auth.php que es la api que mira la sesión con la parte que tengo diseñada por JS, tengo que
+mirar verificador o id. Tengo que elegir cual es la forma.
 
 
 Para mañana:
-Si he terminado js, empiezo a terminar php.

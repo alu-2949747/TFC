@@ -1,0 +1,4 @@
+Al decidir que todo se hace de forma ordenada manteniendo html apartado
+de PHP nos lleva a necesitar usar fetch para pedir datos de construcción
+en todas las partes de la aplicación web. Concretamente uso atuh.php al inicio
+de cada JS para poder verificar que el usuario ha hecho loguin o no.

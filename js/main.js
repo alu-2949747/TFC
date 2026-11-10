@@ -5,6 +5,7 @@ let direccion="plantilla.html?id=";
 //Variables para comprobar inicio de sesión
 let nameusuario="";
 let fotousuario="";
+// esto solo me sirve para hcaer comprobaciones sin la parte servidor, luego puedo traer del fetch el id del usuario
 let sesioniniciada=true;
 let boton1=document.getElementById("iniciosesion");
 let divbotones=document.getElementById("botonesnav");
@@ -23,10 +24,9 @@ function verificarInicio(){
         }
     })
     .then(datosusuario=>{
-        if(usuario.logueado){
+        if(usuario.id){
             nameusuario=usuario.name;
             fotousuario=usuario.photo;
-            sesioniniciada=true;
         }else{
 
         }

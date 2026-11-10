@@ -1,5 +1,9 @@
+
+
 Usaré git
 
-Usaré GitHub
+Usaré GitHub: https://github.com/alu-2949747/TFC
 
 Función y objetivo: Hacer un historial de los cambios del código y otros archivos de documentación. 
+
+He creado el repositorio el 9/11, antes me he encargado de mantenerlo todo manualmente.

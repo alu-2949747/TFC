@@ -7,7 +7,7 @@ include "bdgeneral.php";
 //Hay que iniciar la variable de login en seasson
 
 $name=$_POST["nombre"];
-$pass=$_POST["contrasena"];
+$contrasena=$_POST["contrasena"];
 
 //necesitamos 
 
@@ -20,15 +20,14 @@ $resultado=$stmt->get_result();
 $credenciales=$resultado->fetch_assoc();
 
 
-if ($credenciales === null || !password_verify($psw, $credenciales['contrasena'])) {
-    http_response_code(401);
+if ($credenciales === null || !password_verify($contrasena, $credenciales['contrasena'])) {
     echo json_encode(['ok' => false, 'error' => 'Usuario o contraseña incorrectos']);
 }else{
 $_SESSION['usuarioid']=$credenciales['id'];
 $_SESSION["usuarionombre"]=$credenciales["nombre"];
 $_SESSION["usuariofoto"]=$credenciales["photo"];
 
-echo json_encode(['ok' => true, 'redirect' => 'main.html']);
+echo json_encode(['ok' => true]);
 }
 
 
