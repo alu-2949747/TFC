@@ -2,17 +2,61 @@ LAS TABLAS NO ESTÁN RELACIONADAS
 
 usuarios:
 Mínimo=
--id*auto
--nombre de usuario, varchar (32)
--contraseña, varchar(256)
--email, varchar(64) primary key, unique
+-id int AUTO_INCREMENT primary key,
+-nombre de usuario varchar (32),
+-contraseña varchar(256),
+-email varchar(64) unique
 
 
 plantas:
 Mínimo=
--id*auto primary key
--nombre, varchar(64)
--descripción, varchar(2048)
--foto, varchar(128)
--estrellas int
+-id int AUTO_INCREMENT primary key,
+-nombre varchar(64),
+-descripción varchar(2048),
+-foto varchar(128),
+-estrellas int,
 -humedad int
+
+
+
+Comandos SQL que voy a utilizar:
+
+Creación de tablas-
+
+CREATE TABLE usuarios (
+id int AUTO_INCREMENT primary key,
+nombre de usuario varchar (32),
+contraseña varchar(256),
+email varchar(64) unique
+);
+
+
+CREATE TABLE plantas (
+id int AUTO_INCREMENT primary key,
+nombre varchar(64),
+descripción varchar(2048),
+foto varchar(128),
+estrellas int,
+humedad int
+);
+
+
+Los insert-
+
+INSERT INTO usuarios
+VALUES (value1, value2, value3, ...);
+
+
+
+INSERT INTO plantas
+VALUES (value1, value2, value3, ...);
+
+Explicación: Usaré esta forma de insertar cada elemento en sus respectivas tablas ya que en el código no se añaden elementos a las tablas.
+En el caso de tener que añadir elementos a las tablas tendríamos en el código que añadir esta syntaxis
+INSERT INTO table_name (column1, column2, column3, ...)
+VALUES (value1, value2, value3, ...);
+Dado que usamos param_binding para evitar inyección de código.
+
+
+
+Anexo: No necesitamos configurar más datos importantes de la tabla como tipo de delete/update dado que las tablas no están relacionadas.

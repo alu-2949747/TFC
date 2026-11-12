@@ -1,4 +1,12 @@
 Voy a usar XAMPP y lanzarlo en una maquina virtual.
 
-Debido al redimiento de las maquinas virtuales, al menos en versiones gratuitas o maquinas limitadas en términos de potencia computacional
+Debido al rendimiento de las maquinas virtuales, al menos en versiones gratuitas o maquinas limitadas en términos de potencia computacional
 voy a usar un distro de Linux (ubuntu LTS 22.04, uso esta versión por su compatibilidad y fiabilidad en las máquinas virtuales que yo he manejado).
+
+BD gestión: Usaré phpMyadmin o la terminal. Dado que XAMPP implementa sql, y phpMyadmin, aprovecharé para mantener limpia la máquina y usar esta herramienta si tengo que hacer algo en el entorno gráfico de la base de datos. Lo obligatorio a no ser que opte por la configuración básica de XAMPP para las credenciales de base de datos(admin=root y contraseña="") es cambiar el usuario y contraseña. Tambien tiene un puerto por defecto (3306) que será el que use
+para conectar la parte servidor con la base de datos.
+
+-imágenes: Yo voy a usar una carpeta dentro de la maquina que dedicaré al despliegue. En un despliegue real no se puede usar esto ya que la parte front no tendría acceso a las imágenes. Debo investigar para poder mostrar que se hace en caso de crear una página y subirla a internet. Como podemos hacer para que el usuario suba una imagen y esta sea accesible para el front. 
+Las base de datos tienen la posibilidad de alojar contenido multimedia como imágenes, pero esto no se si es muy usado.
+
+

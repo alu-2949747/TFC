@@ -1,9 +1,9 @@
-De ayer:Ver que me falta de js y terminarlo. Seguir con la documentación. 
-
-Cosa que hacer hoy:
-hacer todo lo que pueda php, si termino empezar a crear la máquina virtual para probar todo bien.
+De ayer:hacer todo lo que pueda php, si termino empezar a crear la máquina virtual para probar todo bien.
 He encontrado un problema aon auth.php que es la api que mira la sesión con la parte que tengo diseñada por JS, tengo que
 mirar verificador o id. Tengo que elegir cual es la forma.
+
+Cosa que hacer hoy:
+Cambiar el contenido para que funcione con la parte de servidor para poder empezar las pruebas. Primero tengo que crear un brench en GitHub para dejar esta parte reflejada.
 
 
 Para mañana:
