@@ -1,9 +1,13 @@
 
-
 Usaré git
 
 Usaré GitHub: https://github.com/alu-2949747/TFC
 
 Función y objetivo: Hacer un historial de los cambios del código y otros archivos de documentación. 
 
-He creado el repositorio el 9/11, antes me he encargado de mantenerlo todo manualmente.
+He creado el repositorio el 9/11/2026, antes me encargaba de mantenerlo todo manualmente.
+
+
+El control de versiones es una forma muy útil de mantener código de programas/aplicaciones puedo recuperar código de forma rápida y eficiente si algo falla en las nuevas versiones. En mi caso no le voy a dar mucha utilidad a esta forma de usarlo y es más una forma de poder reflejar los cambios que he ido haciendo en mi código y familiarizarme con el uso de git.
+
+GitHub: Hay muchos tipos de "web" compatibles y usadas para git, en mi caso elijo GitHub ya que es con la que tengo familiaridad. Aparte de usarse para el control de versiones, GitHub tiene más funciones y se usa para más cosas, por ejemplo es un sitio donde se puede compartir código e incluso hacer proyectos en conjunto tanto de empresas como proyectos libres mantenido o hechos por la comunidad. En mi caso no uso GitHub de esta forma, ya que es un proyecto hecho por una sola persona y lo uso más como un lugar donde mantener el código accesible desde cualquier dispositivo, también es una forma más limpia de tener varias versiones del código. Por ejemplo uso ramas para guardar código que uso para hacer pruebas donde los datos no salen de la base de datos y la parte de servidor no se usa, los pongo yo estáticamente en la parte JS.

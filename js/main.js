@@ -5,17 +5,15 @@ let direccion="plantilla.html?id=";
 //Variables para comprobar inicio de sesión
 let nameusuario="";
 let fotousuario="";
-// esto solo me sirve para hcaer comprobaciones sin la parte servidor, luego puedo traer del fetch el id del usuario
-let sesioniniciada=true;
+//Variable para cambiar los botones en función de estar logueado o no
 let boton1=document.getElementById("iniciosesion");
 let divbotones=document.getElementById("botonesnav");
 
 
 
-/*
-todo este bloque es lo que usaremos para crear el inicio de sesión
+
 function verificarInicio(){
-    fetch(servidor/apir/auth.php)
+    fetch(servidor/api/auth.php)
     .then(response=>{
         if(response.ok){
         return response.json();
@@ -24,9 +22,15 @@ function verificarInicio(){
         }
     })
     .then(datosusuario=>{
-        if(usuario.id){
+        if(usuario.verificador){
             nameusuario=usuario.name;
             fotousuario=usuario.photo;
+
+            let boton3=document.createElement("a");
+            boton3.setAttribute("href", "gestionusuario.html")
+            boton3.innerHTML="<li>gestion de usuario</li>";
+            divbotones.removeChild(boton1);
+            divbotones.appendChild(boton3);
         }else{
 
         }
@@ -35,7 +39,6 @@ function verificarInicio(){
         console.error("error de inicio de sesión")
     });
 }
-*/
 
 
 function cogerDatos() {
@@ -85,20 +88,8 @@ let listita=[
 ]
 
 
-    if(sesioniniciada){
-
-
-
 //logueado es una variable boleana, se rellena desde las cookie que se cargan del fetch que mira si hay loguin o no.
 
-//Ahora mismo está hecho sin el fetch
-
-let boton3=document.createElement("a");
-boton3.setAttribute("href", "gestionusuario.html")
-boton3.innerHTML="<li>gestion de usuario</li>";
-divbotones.removeChild(boton1);
-divbotones.appendChild(boton3);
-}
 
         for (const element of listita) {
             let tarjeta=document.createElement("div");

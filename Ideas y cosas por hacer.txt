@@ -12,3 +12,7 @@ cookies y esto es especialmente grave si la web muestra información sensible.
 
 -La idea sería montar todo lo de js y crear placeholder de los datos, una vez comprobado que todo funciona se puede terminar todo lo de servidor y crear 
 maquina virtual para hacer las pruebas de que todo funciona.
+
+
+
+

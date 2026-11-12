@@ -7,3 +7,7 @@ Lo idóneo sería utilizar algún tipo de control de versiones, algo muy utiliza
 
 git.ignore= Es algo usado en los controles de versiones para mantener código o datos sensibles ocultos. Es algo muy útil que nos ayuda a proteger y mantener datos sensibles desde una configuración
 en vez de revisión constante.
+
+
+
+Trabajar con datos estáticos: Mi intención haciendo pruebas de esta forma es comprobar que la estructura de datos y acciones llevadas por JS son correctas y de esa forma acotar los fallos que puedan dar a la hora de probarlo con el servidor y la base eliminando la parte de JS como posible problema.

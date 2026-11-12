@@ -1,0 +1,52 @@
+-General
+
+Apartado html:
+
+
+
+Apartado JS:
+
+
+
+Apartado PHP:
+
+
+
+
+BD:
+
+
+
+Por partes
+
+auth-conexión_bd:
+
+
+
+Inicio de sesión y registro
+
+
+
+Inicio y Menú
+
+
+
+Plantilla
+
+
+
+Otros
+
+
+
+
+
+
+
+
+
+
+
+
+
+

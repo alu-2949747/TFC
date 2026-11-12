@@ -1,3 +1,24 @@
+-TECNOLOGÍAS USADAS
+
+
+Front end: JavaScript
+Back end: PHP
+Lenguaje de hojas de estilo: CSS
+Base de datos: MariaDB(Dado que voy a usar XAMPP y esta es la que viene por defecto. No hay cambio en las ejecuciones)
+Gestion de base de datos: Terminal y phpMyAdmind
+
+
+¿Por qué?
+He decidido usar estás tecnologías porque son más familiares para mi, centro mi proyecto más en una aplicación sencilla con 
+todas las partes independientes de terceros, eso lo hace sencillo pero robusto a la hora de romperse.
+También quiero mostrar mi compresión respecto a todos los aspecto sobre los 2 cursos del ciclo "Desarrollo de aplicaciones web" o 
+al menos de las más esenciales.
+
+
+
+-QUÉ HACE CADA PARTE DE LA APLICACIÓN
+
+
 He decidido para mayor claridad de lectura y organización, separar según funciones.
 -html: Solo tiene la vista estática, se usa de esqueleto para la aplicación
 -JavaScript: Cambio dinámico o recolección de datos para enviar a la parte servidor, también puede recibir datos por parte del servidor para adaptar 
@@ -11,7 +32,7 @@ CSS: Al igual que en JavaScript podemos enlazar una hoja de estilo a cada archiv
 
 
 
-¿Por qué?
+¿Por qué esta distribución?
 Mi decisión va orientada a unas "Buenas prácticas". Usar todos los medios para poder clarificar y organizar el código ya sea para la lectura propia 
 o de terceros sobre como funciona o a que apunta cada parte de la aplicación.
 Hay otros lenguajes o framework que esto no lo toman como buenas prácticas y simplemente lo imponen, fallando o haciéndose imposible la ejecución del código 

@@ -1,8 +1,38 @@
-let sesioniniciada=true;
+
 let maindeldocumento=document.getElementById("formulario");
+//Variables para cargar en pantalla nombre y photo, aunque la foto ahora mismo son placeholder
+let nameusuario="";
+let fotousuario="";
+
+function verificarInicio(){
+    fetch(servidor/api/auth.php)
+    .then(response=>{
+        if(response.ok){
+        return response.json();
+        }else{
+            throw new Error("Los datos no llegaron bien")
+        }
+    })
+    .then(datosusuario=>{
+        if(usuario.verificador){
+            nameusuario=usuario.name;
+            fotousuario=usuario.photo;
+            maindeldocumento.innerHTML="<h1>Ya estás logueado, te redirigemos a la página principal</h1>";
+            setTimeout(() => {
+            window.location.href = "main.html";    
+            }, 5000);
+        }else{
+
+        }
+    })
+    .catch(error=>{
+        console.error("error de inicio de sesión")
+    });
+}
+
 
 function mirarInicio(){
-    fetch("servidor/iniciodeSesion.php")
+    fetch("servidor/api/iniciosesion.php")
     .then(response=>{
         if(response.ok){
            return response.json()
@@ -27,9 +57,3 @@ function mirarInicio(){
     })
 }
 
-if(sesioniniciada){
-maindeldocumento.innerHTML="<h1>Ya estás logueado, te redirigemos a la página principal</h1>";
-setTimeout(() => {
-window.location.href = "main.html";    
-}, 5000);
-}

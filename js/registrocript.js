@@ -4,19 +4,11 @@ let emailerror=document.getElementById("errorm");
 let formularioco=document.getElementById("envio");
 let mail=document.getElementById("mmail");
 //Aquí tengo que crear un objeto FormData let mailenvio=new FormData();
-let sesioniniciada=true;
-
-/*
-
 let nameusuario="";
 let fotousuario="";
-let boton1=document.getElementById("iniciosesion");
-let divbotones=document.getElementById("botonesnav");
 
-
-todo este bloque es lo que usaremos para crear el inicio de sesión
 function verificarInicio(){
-    fetch(servidor/apir/auth.php)
+    fetch(servidor/api/auth.php)
     .then(response=>{
         if(response.ok){
         return response.json();
@@ -25,10 +17,14 @@ function verificarInicio(){
         }
     })
     .then(datosusuario=>{
-        if(usuario.logueado){
+        if(usuario.verificador){
             nameusuario=usuario.name;
             fotousuario=usuario.photo;
-            sesioniniciada=true;
+            maindeldocumento.innerHTML="<h1>Ya estás logueado, te redirigemos a la página principal</h1>";
+            setTimeout(() => {
+            window.location.href = "main.html";    
+            }, 5000);
+
         }else{
 
         }
@@ -37,11 +33,10 @@ function verificarInicio(){
         console.error("error de inicio de sesión")
     });
 }
-*/
 
 //Tengo que hacer un fetch para mirar si el correo está ya registrado
 function mirarCorreo(){
-    fetch("servidor/buscarusuario.php", {
+    fetch("servidor/api/buscarusuario.php", {
         method: "POST",
         body: mailenvio
     })
@@ -86,13 +81,4 @@ formularioco.addEventListener("submit", function(eve){
     }*/
 })
 //Voy a usar el invalid por defecto, este usa el título como burbuja. Luego el que tengo que usar en js es el submit, ahí preventdefault y mandamos fetch
-
-
-
-if(sesioniniciada){
-maindeldocumento.innerHTML="<h1>Ya estás logueado, te redirigemos a la página principal</h1>";
-setTimeout(() => {
-window.location.href = "main.html";    
-}, 5000);
-}
 

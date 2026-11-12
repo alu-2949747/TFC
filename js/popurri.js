@@ -5,10 +5,9 @@
 
 let nameusuario="";
 let fotousuario="";
-let sesioniniciada=false;
 
 function verificarInicio(){
-    fetch(servidor/apir/auth.php)
+    fetch(servidor/api/auth.php)
     .then(response=>{
         if(response.ok){
         return response.json();
@@ -17,10 +16,9 @@ function verificarInicio(){
         }
     })
     .then(datosusuario=>{
-        if(usuario.logueado){
+        if(usuario.verificador){
             nameusuario=usuario.name;
             fotousuario=usuario.photo;
-            sesioniniciada=true;
         }else{
 
         }
