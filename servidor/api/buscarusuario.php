@@ -1,6 +1,6 @@
 <?php
 //Aquí tenemos que buscar en la base de datos al usuario por los emial, por ejemplo : SELECT * from usuarios where mail = 
-include "./bdgeneral.php";
+include "../bdgeneral.php";
 
 header('Content-Type: application/json; charset=utf-8');
 

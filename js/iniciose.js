@@ -1,11 +1,15 @@
 
 let maindeldocumento=document.getElementById("formulario");
 //Variables para cargar en pantalla nombre y photo, aunque la foto ahora mismo son placeholder
+let botoninicio=document.getElementById("inicio");
+let nombre=document.getElementById("nombree");
+let contrasenaa=document.getElementById("contrasenaa");
+
 let nameusuario="";
 let fotousuario="";
 
 function verificarInicio(){
-    fetch(servidor/api/auth.php)
+    fetch("servidor/api/auth.php")
     .then(response=>{
         if(response.ok){
         return response.json();
@@ -14,25 +18,30 @@ function verificarInicio(){
         }
     })
     .then(datosusuario=>{
-        if(usuario.verificador){
-            nameusuario=usuario.name;
-            fotousuario=usuario.photo;
+        if(datosusuario.verificador){
+            nameusuario=datosusuario.nombre;
+            fotousuario=datosusuario.foto;
             maindeldocumento.innerHTML="<h1>Ya estás logueado, te redirigemos a la página principal</h1>";
             setTimeout(() => {
             window.location.href = "main.html";    
             }, 5000);
         }else{
-
         }
     })
     .catch(error=>{
-        console.error("error de inicio de sesión")
+        console.error("error de inicio de sesión", error);
     });
 }
 
 
 function mirarInicio(){
-    fetch("servidor/api/iniciosesion.php")
+let mailenvio=new FormData();
+mailenvio.append("nombre", nombre.value);
+mailenvio.append("contrasena", contrasenaa.value);
+    fetch("servidor/api/iniciosesion.php",{
+            method: "POST",
+            body: mailenvio
+    })
     .then(response=>{
         if(response.ok){
            return response.json()
@@ -56,4 +65,21 @@ function mirarInicio(){
         console.error(error)
     })
 }
+
+botoninicio.addEventListener("click", function(eve){
+    eve.preventDefault();
+    mirarInicio();
+
+    /* Esto lo pongo en comentario para no perderlo, pero al ser un fetch (asincrono) lo tengo que poner dentro del .then
+    if(resultadofecht){
+        emailerror.textContent = 'El email ya está registrado';
+        emailerror.style.display = 'block';
+    }else{
+        formularioco.submit();//Tenemos que mandar un mensaje para que el usuario sepa que ese email está usado.
+    }*/
+})
+
+
+verificarInicio();
+
 

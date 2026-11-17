@@ -9,9 +9,6 @@ include "bdgeneral.php";
 $name=$_POST["nombre"];
 $contrasena=$_POST["contrasena"];
 
-//necesitamos 
-
-
 $stmt=$mysqli->prepare("SELECT nombre, id, contrasena, photo from usuarios WHERE nombre= ?");
 $stmt->bind_param("s", $name);
 $stmt->execute();
@@ -29,18 +26,4 @@ $_SESSION["usuariofoto"]=$credenciales["photo"];
 
 echo json_encode(['ok' => true]);
 }
-
-
-/*
-if(password_verify($pass, $credenciales["contrasena"])){
-    //aquí le damos a una variable que la contraseña es válida
-    $_SESSION["name"]=$name;
-    $_SESSION["id"]=$credenciales["id"];
-    $_SESSION["photo"]=$credenciales["photo"];
-
-}else{
-    //aquí la variable obtiene que la contraseña no coincide
-}
-*/
-
 

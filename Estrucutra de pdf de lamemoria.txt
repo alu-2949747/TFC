@@ -1,0 +1,25 @@
+ Introducción
+Explicar brevemente de que va el proyecto
+ Justificación
+cual es el su uso en la vida real de tu web.
+ Marco teórico
+Qué tecnologías he usado y por qué.
+ Pregunta de investigación y objetivos
+Qué he investigado para hacer la web y que hace la web
+Mi web puede ser adaptable y eficiente sin usar framework?
+Permitir el registro e inicio de sesión de forma segura.
+Generar el catálogo y las fichas dinámicamente desde la base de datos.
+Cumplir criterios básicos de accesibilidad.
+ Metodología
+Como lo he hecho y que pasos he seguido
+ Resultados y discusión
+No sé bien que hacer aquí
+puedo empezar con lo pruebas de lo que he hecho y hablar de lo que se está viendo.
+Discusión es lo que quería hacer y  no he hecho.
+ Conclusiones
+Conclusiones que he sacado haciendo el proyecto o bien, por ejemplo sobre seguridad o bien pensamientos, por ejemplo en mi caso, es lo mucho que cambia una web con el estilo.
+ Bibliografía
+
+ Anexos (opcionales)
+
+Aquí voy a añadir mi croquis hecho a mano.

@@ -40,7 +40,7 @@ function pintarHumedad(contenedor, llenas) {
 }
 
 function verificarInicio(){
-    fetch(servidor/api/auth.php)
+    fetch("servidor/api/auth.php")
     .then(response=>{
         if(response.ok){
         return response.json();
@@ -49,22 +49,27 @@ function verificarInicio(){
         }
     })
     .then(datosusuario=>{
-        if(usuario.verificador){
-            nameusuario=usuario.name;
-            fotousuario=usuario.photo;
+        if(datosusuario.verificador){
+            nameusuario=datosusuario.nombre;
+            fotousuario=datosusuario.foto;
+            maindeldocumento.innerHTML="<h1>Ya estás logueado, te redirigemos a la página principal</h1>";
+            setTimeout(() => {
+            window.location.href = "main.html";    
+            }, 5000);
         }else{
 
         }
     })
     .catch(error=>{
-        console.error("error de inicio de sesión")
+        console.error("error de inicio de sesión", error);
     });
 }
+
 //Esto es una comprobación para ver si coge bien la id
 console.log(iddirecta);
 
 function cogerDatos() {
-    fetch("servidor/relleno.php?id=" + iddirecta)
+    fetch("servidor/api/relleno.php?id=" + iddirecta)
     .then(response=>{
     if(response.ok){
       return response.json();
@@ -87,6 +92,11 @@ function cogerDatos() {
     });
 }
 
+
+verificarInicio();
+
+
+cogerDatos();
 
 /*
 

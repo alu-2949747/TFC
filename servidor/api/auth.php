@@ -3,19 +3,17 @@
 session_start();
 header('Content-Type: application/json; charset=utf-8');
 
-$logueado = !empty($_SESSION['usuarioid']);
-
-if ($logueado) {
-    $respuesta = [
-        'verificador' => true,
-        'nombre'      => $_SESSION['usuarionombre'] ?? null,
-        'foto'        => $_SESSION['usuariofoto']   ?? null
-    ];
-} else {
+if (empty($_SESSION['usuarioid'])) {
     $respuesta = [
         'verificador' => false,
         'nombre'      => null,
         'foto'        => null
+    ];
+} else {
+    $respuesta = [
+        'verificador' => true,
+        'nombre'      => $_SESSION['usuarionombre'] ?? null,
+        'foto'        => $_SESSION['usuariofoto']   ?? null
     ];
 }
 

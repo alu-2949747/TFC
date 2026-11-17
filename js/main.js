@@ -11,9 +11,8 @@ let divbotones=document.getElementById("botonesnav");
 
 
 
-
 function verificarInicio(){
-    fetch(servidor/api/auth.php)
+    fetch("servidor/api/auth.php")
     .then(response=>{
         if(response.ok){
         return response.json();
@@ -22,27 +21,26 @@ function verificarInicio(){
         }
     })
     .then(datosusuario=>{
-        if(usuario.verificador){
-            nameusuario=usuario.name;
-            fotousuario=usuario.photo;
-
-            let boton3=document.createElement("a");
-            boton3.setAttribute("href", "gestionusuario.html")
-            boton3.innerHTML="<li>gestion de usuario</li>";
-            divbotones.removeChild(boton1);
-            divbotones.appendChild(boton3);
+        if(datosusuario.verificador){
+            nameusuario=datosusuario.nombre;
+            fotousuario=datosusuario.foto;
+            maindeldocumento.innerHTML="<h1>Ya estás logueado, te redirigemos a la página principal</h1>";
+            setTimeout(() => {
+            window.location.href = "main.html";    
+            }, 5000);
         }else{
-
+            console.log("Todo va bien, no estás logueado")
         }
     })
     .catch(error=>{
-        console.error("error de inicio de sesión")
+        console.error("error de inicio de sesión", error);
     });
 }
 
 
+
 function cogerDatos() {
-    fetch(servidor/conectarbasededatos.php)
+    fetch("servidor/api/main.php")
     .then(response=>{
     if(response.ok){
       return response.json();
@@ -51,27 +49,35 @@ function cogerDatos() {
     }
 })
     .then(listadePlantas=>{
-        /*
         for (const element of listadePlantas) {
             let tarjeta=document.createElement("div");
             let fototarjeta=document.createElement("img");
             let nombretarjeta=document.createElement("p");
             let emotarjeta=document.createElement("p");
-            fototarjeta.setatributte("src", element.foto);
-            tarjeta.appendchild(fototarjeta);
+            let enlace=document.createElement("a");
+            tarjeta.classList.add("tarjeta");
+            enlace.setAttribute("href", direccion + element.id);
+            fototarjeta.setAttribute("src", element.foto);
+            enlace.appendChild(fototarjeta);
+            tarjeta.appendChild(enlace);
             nombretarjeta.textContent=element.nombre;
-            tarjeta.appendchild(nombretarjeta);
-            emotarjeta.innerHTML=element.emoticonos;
-            tarjeta.appendchild(emotarjeta);
-        }*/
+            tarjeta.appendChild(nombretarjeta);
+            emotarjeta.innerHTML=element.estrellas;
+            tarjeta.appendChild(emotarjeta);
+            lienzo.appendChild(tarjeta);
+        }
        //Todo lo que está comentado es una idea aproximada de lo que voy a tener que hacer para crear las tarjetas a partir del fetch
        //cogiendo los datos desde la BD.
     })
     .catch(error=>{
         console.error(error);
     });
-}       
+}
 
+
+verificarInicio();
+cogerDatos();
+/*
 let listita=[
     { nombre: "cactus", foto: "assets/nenufar victoria.jpg", emoticonos: "fácil", id: 3},
     { nombre: "rosa", foto: "assets/nenufar victoria.jpg", emoticonos: "fácil", id: 1 },
@@ -107,4 +113,4 @@ let listita=[
             emotarjeta.innerHTML=element.emoticonos;
             tarjeta.appendChild(emotarjeta);
             lienzo.appendChild(tarjeta);
-        }
+        }*/

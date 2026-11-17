@@ -3,12 +3,13 @@ let maindeldocumento=document.getElementById("formulario");
 let emailerror=document.getElementById("errorm");
 let formularioco=document.getElementById("envio");
 let mail=document.getElementById("mmail");
-//Aquí tengo que crear un objeto FormData let mailenvio=new FormData();
+let mailenvio=new FormData();
+mailenvio.append("email", mail.value);
 let nameusuario="";
 let fotousuario="";
 
 function verificarInicio(){
-    fetch(servidor/api/auth.php)
+    fetch("servidor/api/auth.php")
     .then(response=>{
         if(response.ok){
         return response.json();
@@ -17,22 +18,22 @@ function verificarInicio(){
         }
     })
     .then(datosusuario=>{
-        if(usuario.verificador){
-            nameusuario=usuario.name;
-            fotousuario=usuario.photo;
+        if(datosusuario.verificador){
+            nameusuario=datosusuario.nombre;
+            fotousuario=datosusuario.foto;
             maindeldocumento.innerHTML="<h1>Ya estás logueado, te redirigemos a la página principal</h1>";
             setTimeout(() => {
             window.location.href = "main.html";    
             }, 5000);
-
         }else{
 
         }
     })
     .catch(error=>{
-        console.error("error de inicio de sesión")
+        console.error("error de inicio de sesión", error);
     });
 }
+
 
 //Tengo que hacer un fetch para mirar si el correo está ya registrado
 function mirarCorreo(){
@@ -42,7 +43,7 @@ function mirarCorreo(){
     })
     //Tengo que construir un fetch que mande el correo que es lo que se
     //mira en la api
-    .then(reponse=>{
+    .then(response=>{
         if(response.ok){
 
         }else{
