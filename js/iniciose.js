@@ -1,7 +1,8 @@
 
 let maindeldocumento=document.getElementById("formulario");
 //Variables para cargar en pantalla nombre y photo, aunque la foto ahora mismo son placeholder
-let botoninicio=document.getElementById("inicio");
+//let botoninicio=document.getElementById("inicio"); es posible que esto no me sirva
+let mandarconf=document.getElementById("enviof");
 let nombre=document.getElementById("nombree");
 let contrasenaa=document.getElementById("contrasenaa");
 
@@ -66,7 +67,7 @@ mailenvio.append("contrasena", contrasenaa.value);
     })
 }
 
-botoninicio.addEventListener("click", function(eve){
+mandarconf.addEventListener("submit", function(eve){
     eve.preventDefault();
     mirarInicio();
 

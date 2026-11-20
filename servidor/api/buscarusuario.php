@@ -10,7 +10,7 @@ $email=$_POST["mail"];
 //Aquí vamos a hacer un execute a la base de datos buscando el usuario por email.
 
 
-$stmt=$mysqli->prepare("SELECT * from usuarios WHERE mail= ?");
+$stmt=$mysqli->prepare("SELECT * from usuarios WHERE email= ?");
 $stmt->bind_param("s", $email);
 $stmt->execute();
 

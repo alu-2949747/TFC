@@ -52,10 +52,7 @@ function verificarInicio(){
         if(datosusuario.verificador){
             nameusuario=datosusuario.nombre;
             fotousuario=datosusuario.foto;
-            maindeldocumento.innerHTML="<h1>Ya estás logueado, te redirigemos a la página principal</h1>";
-            setTimeout(() => {
-            window.location.href = "main.html";    
-            }, 5000);
+            console.log("Estás logueado")
         }else{
 
         }

@@ -8,6 +8,8 @@ nav {display: flex; justify-content: space-between;}
 li {color: gray; list-style: none; background-color: blueviolet; 
     border-color: bisque; border-style: solid; border-radius: 3px;}
 li:hover {background-color: darkmagenta;}
+#mini {text-align: right; padding-right: 20px;}
+.leyenda {padding: 0px;}
 
 .contenedor-tarjetas {
   display: grid;

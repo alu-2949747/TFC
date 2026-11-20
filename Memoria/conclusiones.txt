@@ -2,4 +2,4 @@ Lo importante que es la seguridad y la robustez
 
 Lo importante que es a la hora de hacer pruebas forzar "disable cache"
 
-En general la herramienta de F12 te da muchos detalles para encontrar fallos mejoras.
+En general la herramienta de F12 te da muchos detalles para encontrar fallos y/o mejoras.

@@ -7,3 +7,13 @@ recopilar información del usuario, lo lógico para mi es que no puedan guardar 
 accesibilidad: Es obligatorio que las páginas web tenga un "AA" en la calificación de accesibilidad en las web. (Tengo que investigar si esto es una
 obligación para web comerciales o públicas y que para web personales esto no es necesario, la lógica me dicta que una web personal no comercial no tendría
 que ajustarse a "AA")
+
+
+
+
+
+La cookie de sesión es técnica y está exenta de consentimiento (LSSI, art. 22.2), así que no necesitas banner.
+El nivel AA es obligatorio para el sector público (RD 1112/2018) y para ciertos servicios privados (Ley 11/2023), pero no para una web personal.
+
+
+

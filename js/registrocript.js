@@ -1,10 +1,8 @@
 
 let maindeldocumento=document.getElementById("formulario");
 let emailerror=document.getElementById("errorm");
-let formularioco=document.getElementById("envio");
+let mandarconf=document.getElementById("enviof");
 let mail=document.getElementById("mmail");
-let mailenvio=new FormData();
-mailenvio.append("email", mail.value);
 let nameusuario="";
 let fotousuario="";
 
@@ -37,6 +35,8 @@ function verificarInicio(){
 
 //Tengo que hacer un fetch para mirar si el correo está ya registrado
 function mirarCorreo(){
+    let mailenvio=new FormData();
+    mailenvio.append("mail", mail.value);
     fetch("servidor/api/buscarusuario.php", {
         method: "POST",
         body: mailenvio
@@ -45,20 +45,20 @@ function mirarCorreo(){
     //mira en la api
     .then(response=>{
         if(response.ok){
-
+            return response.json()
         }else{
 
         }
     })
     .then(mailususuario=>{
         //tengo que mirar de alguna forma si me viene un mail, es la forma de confirma que el mail no es válido porque ya está registrado
-        if(mailususuario.email){
+        if(mailususuario){
             console.log("El email está registrado");
                     emailerror.textContent = 'El email ya está registrado';
                     emailerror.style.display = 'block';
                 
         }else{
-            formularioco.submit();//Tenemos que mandar un mensaje para que el usuario sepa que ese email está usado.
+            mandarconf.submit();//Tenemos que mandar un mensaje para que el usuario sepa que ese email está usado.
             console.log("El email no está registrado, todo ha ido bien");
         }
     })
@@ -69,7 +69,7 @@ function mirarCorreo(){
 
 //Tengo que validar datos antes de enviarselo al servidor
 
-formularioco.addEventListener("submit", function(eve){
+mandarconf.addEventListener("submit", function(eve){
     eve.preventDefault();
     mirarCorreo();
 
@@ -83,3 +83,4 @@ formularioco.addEventListener("submit", function(eve){
 })
 //Voy a usar el invalid por defecto, este usa el título como burbuja. Luego el que tengo que usar en js es el submit, ahí preventdefault y mandamos fetch
 
+verificarInicio();

@@ -21,7 +21,7 @@ Mínimo=
 
 CREATE TABLE usuarios (
 id int AUTO_INCREMENT PRIMARY KEY,
-nombre de usuario varchar (32) NOT NULL,
+nombre_de_usuario varchar (32) NOT NULL,
 contraseña varchar(256) NOT NULL,
 email varchar(64)  unique NOT NULL
 )
@@ -35,23 +35,3 @@ foto varchar(128),
 estrellas int,
 humedad int
 )
-
-
-
-INSERT INTO plantas (nombre, descripción, foto, estrellas, humedad) VALUES ('manzano', "Es un árbol de mediano tamaño (4 m de altura), inerme, caducifolio, de copa redondeada abierta y numerosas ramas que se desarrollan casi horizontalmente. El tronco tiene corteza agrietada que se desprende en placas. Las hojas, estipuladas y cortamente pecioladas, son ovaladas, acuminadas u obtusas, de base cuneada o redondeada, generalmente de bordes aserradas pero ocasionalmente sub-enteras, de fuerte color verde y con pubescencia en el envés. Al estrujarlas despiden un agradable aroma.
-
-La inflorescencia es una cima umbeliforme o corimbiforme con 4-8 flores hermafroditas de ovario ínfero, siendo la central la primera en formarse en posición terminal, resultando la más desarrollada y competitiva. A esta se le llama comúnmente «flor reina» y generalmente produce los frutos de mayor tamaño y calidad. Dichas flores son hermafroditas, con un cáliz de cinco sépalos, una corola de 5 pétalos blancos, redondeados, frecuentemente veteados de rojo o rosa, con uña milimétrica y 20 estambres. El manzano florece en primavera antes de la aparición anual de sus hojas. El fruto, la manzana, es un pomo de 30-100 por 35-110 mm, globoso, con restos del cáliz en el ápice, verde, amarillo, rojizo, etc. con semillas de 7-8 por 4 mm. La manzana suele madurar hacia el otoño. La del manzano silvestre se diferencia por un color verde amarillento en su piel y de sabor agrio.", "manzano.jpg", 3, 5)
-
-INSERT INTO plantas (nombre, descripción, foto, estrellas, humedad) VALUES ('albaca', 'Ocimum basilicum es una hierba aromática anual de la familia de las lamiáceas nativa de las regiones tropicales de África Central y el sudeste asiático, que se cultiva desde hace milenios.[1] Es una planta tierna y se utiliza en cocinas de todo el mundo. Hay muchas variedades de Ocimum basilicum, así como varias especies relacionadas. El tipo que se usa comúnmente para dar sabor se llama popularmente hierba real, albahaca, basílico[2] o alhábega, a diferencia de la variedad tailandesa (Ocimum basilicum var. thyrsiflora), Ocimum × citriodorum y el tulsí. Las variedades más comunes de Ocimum basilicum son cultivos anuales, pero algunas son perennes en climas cálidos y tropicales, como algunos híbridos.', 'albaca.jpg', 1, 3)
-
-INSERT INTO plantas (nombre, descripción, foto, estrellas, humedad) VALUES ('perejil', 'Planta herbácea bienal, aunque puede cultivarse también como anual. Forma una roseta empenachada de hojas muy divididas, alcanza los 30 cm de altura y posee tallos floríferos que pueden llegar a rebasar los 120 cm con pequeñas flores verde amarillentas y negras.
-
-Su cultivo se conoce desde hace más de tres mil años, siendo una de las plantas aromáticas más populares de la gastronomía mundial.
-
-La variedad perejil grande Petroselinum sativum tuberosum, posee una raíz engrosada axonomorfa, parecida a la chirivía, que es la que se consume como hortaliza cruda o cocinada. Esta variedad tiene hojas más grandes y rugosas que las del perejil común y más similares a la especie silvestre.', 'perejil.jpg', 1, 2)
-
-INSERT INTO plantas (nombre, descripción, foto, estrellas, humedad) VALUES ('palera', 'Planta arbustiva de la familia Cactaceae. Como la mayoría de los miembros de este género carece de hojas nomofilas, los segmentos o cladodios en que se divide, son tallos capaces de ramificarse, emitiendo flores y frutos. Estos tallos son planos, ovales y de color verde medio. Poseen dos clases de espinas, reunidas en los gloquidios (especie de cojincillos) de las areolas, unas largas y duras, y otras cortas y finas con aspecto velloso, conocidas como “penepes” en la zona cordillerana de Argentina.
-
-Las flores, en forma de corona, nacen de las areolas en los bordes de los segmentos. Florece una vez al año y tanto el fruto como la flor pueden ser de diversos colores, desde el amarillo al rojo.
-
-El fruto maduro es una baya de forma ovalada con diámetros de entre 5,5 y 7 cm, una longitud de 5 cm a 11 cm y un peso variable entre 43 y 220 g. Tiene una cáscara gruesa, espinosa, y con una pulpa abundante en semillas o pepas.', 'palera.jpg', 2, 1 )

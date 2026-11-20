@@ -31,3 +31,11 @@ Debido a que es una página muy sencilla, me facilita poder destacar la usabilid
 La intención a la hora de hacer la página es poca complejidad y que sea intuitiva, botones que se oscurecen o cambia de color al pasar por encima, pocos 
 apartados y explicaciones claras y concisas. También podría añadir una página de inicio que te lleve a una página principal con una breve texto explicando dinámicas de uso, como por ejemplo:"Haz click en las fotos de las plantas para poder verlas en mayor detalle".
 Incluir que la página sea responsive también ayuda a la usabilidad debido a que evita a que se rompa la estructura por abrir la página en dispositivos más pequeños o grandes.
+
+
+
+Responsive.
+
+El uso de wrap para que la página se adapte al espacio.
+
+El uso de @media para que la página se adapte a las medidas del dispositivo, pudiendo cambiar el aspecto o tamaño de algunos elementos de forma dinámica.

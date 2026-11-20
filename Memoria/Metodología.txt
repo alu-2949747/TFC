@@ -1,0 +1,20 @@
+Como he hecho el proyecto.
+
+He empezado con un croquis, un idea general y pequeñas funcionalidades. He ido anotando las partes de código que creía que iban a funcionar con las ideas generales que tenía.
+
+Después del croquis he creado todas las carpetas y un index.html. Lo primero que he probado es a crear y enlazar todas las partes que no incluye php ni bd.
+Aquí lo primero es ver que se enlaza css, js y html.
+
+Tras enlazarlo todo he ido pasando lo del croquis a html y para mayor claridad he creado las estructura con léxico descriptivo. He creado un JS genérico, solo para añadir código que creo que usaré, pero, que aún no tengo claro. Las partes que sé con claridad donde van las he intentado llamar igual o parecido y diferenciarlas con .*, por ejemplo main.html y main.js.
+
+He hecho placeholders, para poder ver la estructura de una forma menos abstracta.
+
+Desarrollo toda la parte js y php,  
+
+Las pruebas las he llevado casi todas en una máquina virtual de ubuntu. Instalado XAMPP, y con herramientas de desarrollador. En varias ocaciones he tenido que optar por mirar log de php e incluso de la base de datos.
+
+
+
+Anexo:
+-Partes importantes o ideas las he dejado guardadas en bloc de notas
+-Tengo un bloc de notas donde pongo lo que hice ayer, lo que he hecho hoy y lo que haré mañana.

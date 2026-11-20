@@ -1,0 +1,17 @@
+La web tiene un icono principal arriba a la izquierda. Si se hace click en el te manda a menú principal.
+También tiene diferentes apartados: inicio de sesión, contacto y comprar.
+
+Nada más iniciar la web abrirá por index.html, que es una parte de la web que te da la bienvenida, desde ella podemos por ejemplo ir a menú principal
+por el icono principal o darle a algunos de los apartados.
+
+Inicio de sesión nos permite iniciar sesión o registrarnos con un vinculo si no lo estás. Tanto inicio de sesión como registro de manda directamente 
+al menú principal una vez iniciado sesión o registrado respectivamente. Si entramos a estos apartados teniendo la sesión iniciada, aparecerá un mensaje
+y nos redirigirá al menú principal en 5 segundo. 
+
+En el menú principal aparecerán todas las plantas que hay, para poder verlas en mayor detalle solo hay que hacer click en su imagen.
+
+Comprar te llevará a una web tienda de plantas (No es mía y no está relacionada con mi proyecto, es solo un ejemplo) .
+
+Contacto te mandará a tu email y auto rellenará el mensaje de email para mandarme a mi el mensaje.
+
+Una vez iniciada la sesión, saldrá un texto diciendo tú nombre y un enlace para poder cerrar la sesión.
