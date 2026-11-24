@@ -1,0 +1,158 @@
+body {background-color: burlywood; min-height: 100vh; display: grid;   grid-template-rows: auto minmax(60vh, 1fr) auto;
+;}
+.logotipop {display: inline-block;}
+h1,h2,h3 {color: white;}
+p {color: gray;}
+.ini {display: inline-block;}
+a {text-decoration: none; color: blue;}
+nav {display: flex; justify-content: space-between;}
+li {color: gray; list-style: none; background-color: blueviolet; 
+    border-color: bisque; border-style: solid; border-radius: 3px;}
+li:hover {background-color: darkmagenta;}
+#iniciose {text-align: right; padding-right: 20px;}
+.leyenda {padding: 0px;}
+span {margin: 0px;}
+.errornombreycontrasena {color: red;}
+.errorm {color: red;}
+
+
+#fotodeplantilla {width: 300px; height: 300px;}
+#partearriba {  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;}
+
+.contenedor-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 280px);
+  gap: 20px;
+  padding: 20px;
+  width: 100%;
+  justify-content: center;
+}
+
+.tarjeta {
+  width: 280px; 
+  height: 310px;  
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: center;
+}
+
+.tarjeta img {
+  width: 100%;         
+  height: 230px;       
+  object-fit: cover;     
+  display: block;       
+}
+
+.tarjeta p{
+  margin: 10px;
+  text-align: center;
+}
+
+  footer {
+  background-color: #3b2a1e;  
+  color: #eee;
+  margin-top: 2rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-col h3 {
+  color: white;
+  margin-bottom: 0.75rem;
+}
+
+.footer-col p,
+.footer-col address {
+  color: #ccc;
+  font-style: normal; 
+  line-height: 1.6;
+}
+
+.footer-col a {
+  color: #d6b4ff;  
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  text-decoration: underline;
+  color: white;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-bottom {
+  border-top: 1px solid #5a4436;
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+.akar-icons--star {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  --svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M11.074 2.633c.32-.844 1.531-.844 1.852 0l2.07 5.734a.99.99 0 0 0 .926.633h5.087c.94 0 1.35 1.17.611 1.743L18 14a.97.97 0 0 0-.322 1.092L19 20.695c.322.9-.72 1.673-1.508 1.119l-4.917-3.12a1 1 0 0 0-1.15 0l-4.917 3.12c-.787.554-1.83-.22-1.508-1.119l1.322-5.603A.97.97 0 0 0 6 14l-3.62-3.257C1.64 10.17 2.052 9 2.99 9h5.087a.99.99 0 0 0 .926-.633z'/%3E%3C/svg%3E");
+  background-color: currentColor;
+  -webkit-mask-image: var(--svg);
+  mask-image: var(--svg);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+}
+
+
+.ant-design--star-filled {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Cpath fill='%23ecd502' d='m908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5c-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 0 0 .6 45.3l183.7 179.1l-43.4 252.9a31.95 31.95 0 0 0 46.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2c17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9l183.7-179.1c5-4.9 8.3-11.3 9.3-18.3c2.7-17.5-9.5-33.7-27-36.3'/%3E%3C/svg%3E");
+}
+
+.boxicons--water-drop {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 22c4.41 0 8-3.59 8-8c0-7.49-7.2-11.69-7.5-11.87a.98.98 0 0 0-.99 0C11.2 2.3 4.01 6.5 4.01 14c0 4.41 3.59 8 8 8Zm0-17.81c1.52 1.03 6 4.52 6 9.81c0 3.31-2.69 6-6 6s-6-2.69-6-6c0-5.28 4.48-8.78 6-9.81'/%3E%3C/svg%3E");
+}
+
+
+
+.boxicons--water-drop-fill {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%230000FF' d='M12.5 2.13a.98.98 0 0 0-.99 0C11.2 2.3 4.01 6.5 4.01 14c0 4.41 3.59 8 8 8s8-3.59 8-8c0-7.49-7.2-11.69-7.5-11.87Z'/%3E%3C/svg%3E");
+}
+
+@media (max-width: 700px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}

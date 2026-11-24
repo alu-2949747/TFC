@@ -1,0 +1,17 @@
+Seguridad utilizada en la web
+
+
+-password hash
+
+
+-password verify
+
+
+-Base de datos: inyección de código. Por eso vamos a usar bind_param, incluso para Select o un solo paremetro.
+
+
+-Robo de sesión y cookies
+
+-htmlspecialchars, prevención de inyección de código. Cuando se lee algo proveniente de input o texto que pueda producir problemas de inyección. Además previene la lectura de etiquetas que pueden dar problemas.
+
+-No usar js como validador de datos o acciones

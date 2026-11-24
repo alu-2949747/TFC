@@ -1,0 +1,15 @@
+De ayer:  hashea bien la contraseña, pero lo guarda en el correo en la base de datos, también tengo que arreglar la parte de js para que compruebe el correo antes de hacer el registro. Creo que lo que hace falta hacer en js es cambiar el evento a click, aunque quizá luego fallen otras cosas.
+Tengo que crear un texto y localizarlo justo debajo de el div "nav" para que te indique que estás logueado y diga tú nombre, puedo aprovechar para ponerle alguna forma de cerrar sesión. 
+Tengo que hacer el resto de imágenes de las pruebas. No he hecho una imagen de la plantilla, también hay que arreglarla para que se vea bien, y debo poner que significan las estrellas y la humedad.
+
+Debo cambiar la pagina de registro de php, si falla el correo está bien que lo corrija, pero, si hay cualquier cosa falla redirigimos a error.html y si va 
+bien mandamos a main.html.
+
+También tengo que empezar a crear limites para los input del form de html, si no quiero hacerlo en js, tengo que hacerlo con html, debo buscar como se hace, aunque creo que es un parámetro de los propios input, también tengo que comprobar que me muestra cuando esto pasa.
+
+hoy: tengo que validar datos con js, al anular el click en el evento no me efectua las comprobaciones de html.
+en la máquina virtual probrar registro, inicio de sesión, cerrar sesión. y hacer capturas de todo.
+Si me sobra tiempo empezar a crear la memoria con libre office.
+
+
+Para mañana:

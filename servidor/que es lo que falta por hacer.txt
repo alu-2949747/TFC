@@ -1,0 +1,9 @@
+-Terminar el archivo relleno.php, ver si el código que tengo comentado me vale o hay que adaptarlo con placeholders
+
+-Terminar inicio de sesión y decidir como actuar, solo por php o solo por js, es más fácil por solo php, pero esto hace que tenga que tirar por 
+otro html con aviso predeterminado.
+
+-Terminar de recoger todos los campos y crear el envió a base de datos, luego preparar también el dato de vuelta con el registro, si todo va bien tiene 
+o bien que leer algo dato y ponerlo o bien abrir otra página. Me quita de problemas redirigir directamente a main o index.
+
+-Comprobar si hay que hacer algo más en la conexión de bdgeneral.php

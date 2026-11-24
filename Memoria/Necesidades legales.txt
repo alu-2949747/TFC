@@ -1,0 +1,9 @@
+Foto: Derechos de uso
+
+cookies: Las cookies que recolectan información personal del usuario deben ser notificadas obligatoriamente y dar la posibilidad de desactivarlas. Esto es 
+para cookies que recojan información, las esenciales para el funcionamiento de la página (No sé si es obligatoriamente que estas esenciales no puedan
+recopilar información del usuario, lo lógico para mi es que no puedan guardar información personal del usuario aquí) puedes ponerlas sin poder rechazarse.
+
+accesibilidad: Es obligatorio que las páginas web tenga un "AA" en la calificación de accesibilidad en las web. (Tengo que investigar si esto es una
+obligación para web comerciales o públicas y que para web personales esto no es necesario, la lógica me dicta que una web personal no comercial no tendría
+que ajustarse a "AA")

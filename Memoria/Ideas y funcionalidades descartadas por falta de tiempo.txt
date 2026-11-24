@@ -1,0 +1,12 @@
+-Gestión de usuario:
+Favoritos= Esta funcionalidad supondría marcar en un menú para poder dar prioridad a diferentes items. Resaltarlas respecto a otras para tenerlas
+siempre a mano. La forma de hacerlo técnicamente en mi caso es con una tercera tabla en la base de datos y relacionarlas. Esto añade complejidad. No sé si hay otra forma de crear esta lista y que no se rompa con el tiempo o con alguna acción del usuario.
+rellenar datos no imprescindibles=
+Guardar memoria de contenido visto=Esto si se puede hacer con cookies, supongo que se puede actualizar
+-Tipos:
+Agrupación de las plantas según algún criterio
+-contacto:
+Segmento de la página que manda un texto a el correo (Sustituido por enlace que te lleva a tu propio correo con un correo enlazado al que mandar)
+-Admin:
+Figura que podría moderar a otros usuarios o añadir contenido a la página web a partir de unas plantillas. Debido a la automatización de contenido mediante 
+plantillas y datos proveniente de la base de datos, se puede hacer que un admin añada más contenido sin romper la página y ser totalmente funcional.

@@ -1,0 +1,9 @@
+Alegsa, L. (9 de marzo de 2026). Modelo cliente-servidor: qué es, cómo funciona y ejemplos. AlegsaOnline.com. https://es.alegsaonline.com/art/20972
+
+w3school:
+
+documentación de JS:
+
+documentación de PHP:
+
+cerrar sesión = https://www.php.net/manual/es/function.session-destroy.php

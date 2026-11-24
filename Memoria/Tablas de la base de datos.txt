@@ -1,0 +1,37 @@
+LAS TABLAS NO ESTÁN RELACIONADAS
+
+usuarios:
+Mínimo=
+-id auto primary key,
+-nombre de usuario varchar (32),
+-contraseña varchar(256),
+-email varchar(64)  unique
+
+
+plantas:
+Mínimo=
+-id int AUTO_INCREMENT PRIMARY KEY,
+-nombre varchar(64),
+-descripcion varchar(2048),
+-foto varchar(128),
+-estrellas int,
+-humedad int
+
+
+
+CREATE TABLE usuarios (
+id int AUTO_INCREMENT PRIMARY KEY,
+nombre_de_usuario varchar (32) NOT NULL,
+contraseña varchar(256) NOT NULL,
+email varchar(64)  unique NOT NULL
+)
+
+
+CREATE TABLE plantas (
+id int AUTO_INCREMENT PRIMARY KEY,
+nombre varchar(64),
+descripcion varchar(2048),
+foto varchar(128),
+estrellas int,
+humedad int
+)

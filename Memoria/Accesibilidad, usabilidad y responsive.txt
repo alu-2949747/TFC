@@ -1,0 +1,33 @@
+sitios de interés para investigar:
+-https://es.scribd.com/document/1078990220/Heuristicas-Nielsen
+-https://seopromarketing.online/10-heuristicas-de-usabilidad-de-nielsen/
+
+
+/Esto lo guardo para ayudar a los emoticonos con la accesibilidad 
+<div id="divemoticono" role="img" aria-label="3 de 5 estrellas, 2 de 5 de agua"></div>
+/
+
+Qué es y como lo valoro.
+
+Accesibilidad:
+Es el concepto con el que se busca que paginas web puedan ser utilizadas por cualquier persona, independientemente de sus facultades o problemas.
+Busca aportar recursos para que la página sea navegable para cualquier problema, imágenes claras, texto adaptable, texto descriptivo para para que un lector pueda leerlo, color de contraste para que sea perceptible.
+
+Cuando se realiza una página hay que pensar en estos cualidades para ir complementándolas, cada día el uso de internet es mayor y con eso conlleva a gente más diversa accediendo a paginas web, aplicaciones... esto ha hecho que la adaptabilidad y accesibilidad a las páginas haya sido cada vez más importante.
+Actualmente se valora a las páginas en función de la accesibilidad que tienen con notas, que son "A-AA-AAA", siendo cuanto más A tenga de nota la página, mejor accesibilidad tiene. Actualmente se pide que páginas públicas y privadas tenga como mínimo "AA" como nota mínima de accesibilidad.
+
+Esto hace que como programador, tanto al diseñas como a la hora de escribir código la accesibilidad sea un punto importante donde apoyarse y no ovlidarse, de hecho, por experiencia propia sé que hay empresas con páginas web antigüas que tienen que adaptar páginas o secciones enteras mucho después de hacerlas debido a los requisitos de accesibilidad que se van pidiendo con el tiempo.
+
+Cosas importantes a la hora de tener en cuenta sobre la accesibilidad pueden ser texto adaptable, colores claros no confundibles con el fondo y colores 
+de letras que hagan contraste y etiquita desciptivas a aquellos elementos que no tenga texto de la página.
+
+
+En mi página web he llevado a cabo esto con texto descriptivo en fotos y emoticonos, colores de letras con contraste respecto al fondo y botones de apartados grandes. También usar técnicas responsives para evitar textos y/o imagenes muy pequeñas.
+
+
+
+Usabilidad:
+Debido a que es una página muy sencilla, me facilita poder destacar la usabilidad.
+La intención a la hora de hacer la página es poca complejidad y que sea intuitiva, botones que se oscurecen o cambia de color al pasar por encima, pocos 
+apartados y explicaciones claras y concisas. También podría añadir una página de inicio que te lleve a una página principal con una breve texto explicando dinámicas de uso, como por ejemplo:"Haz click en las fotos de las plantas para poder verlas en mayor detalle".
+Incluir que la página sea responsive también ayuda a la usabilidad debido a que evita a que se rompa la estructura por abrir la página en dispositivos más pequeños o grandes.

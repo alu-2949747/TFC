@@ -1,0 +1,39 @@
+-TECNOLOGÍAS USADAS
+
+
+Front end: JavaScript
+Back end: PHP
+Lenguaje de hojas de estilo: CSS
+Base de datos: MariaDB(Dado que voy a usar XAMPP y esta es la que viene por defecto. No hay cambio en las ejecuciones)
+Gestion de base de datos: Terminal y phpMyAdmind
+
+
+¿Por qué?
+He decidido usar estás tecnologías porque son más familiares para mi, centro mi proyecto más en una aplicación sencilla con 
+todas las partes independientes de terceros, eso lo hace sencillo pero robusto a la hora de romperse.
+También quiero mostrar mi compresión respecto a todos los aspecto sobre los 2 cursos del ciclo "Desarrollo de aplicaciones web" o 
+al menos de las más esenciales.
+
+
+
+-QUÉ HACE CADA PARTE DE LA APLICACIÓN
+
+
+He decidido para mayor claridad de lectura y organización, separar según funciones.
+-html: Solo tiene la vista estática, se usa de esqueleto para la aplicación
+-JavaScript: Cambio dinámico o recolección de datos para enviar a la parte servidor, también puede recibir datos por parte del servidor para adaptar 
+el contenido que se ve, se puede añadir el código de JavaScript de varias formas en el mismo archivo html, en el caso de querer separarlo hay que apuntarle con una dirección válida. De esta forma también me permite crear hojas con lógica compartida en fragmento de la aplicación que no necesite lógica concreta.
+-PHP: Entorno servidor, trata sobre todo un enlace entre la vista y la base de datos, también lo uso para poder guardar datos necesario entre diferentes
+partes de la aplicación mediante $_SESSION. Por lo que he investigado y por uso personal, también se puede añadir lenguaje "html" e incluso etiquetas "script" dentro de ese html para poder crear paginas con variables directamente sacadas de servidor, esto lo hace más fácil y evitar pasos para conectar 
+lo que ve el clientes y el servidor, pero, también rompe una separación de cada tecnología. Debido a mi elección en el uso de separar cada tecnología 
+he usado más veces la conexión entre la parte back y front end para poder sacar datos que me podría haber ahorrado escribiendo en el propio archivo 
+las etiquetas html (Abriendo y cerrando <?php ?> según convenga).
+CSS: Al igual que en JavaScript podemos enlazar una hoja de estilo a cada archivo html o escribir el estilo en el propio archivo html dentro de las etiquetas <style></style>. Por motivos de claridad y coherencia he elegido también mantener las hojas de estilo separada de los archivos html.
+
+
+
+¿Por qué esta distribución?
+Mi decisión va orientada a unas "Buenas prácticas". Usar todos los medios para poder clarificar y organizar el código ya sea para la lectura propia 
+o de terceros sobre como funciona o a que apunta cada parte de la aplicación.
+Hay otros lenguajes o framework que esto no lo toman como buenas prácticas y simplemente lo imponen, fallando o haciéndose imposible la ejecución del código 
+sin respetar las particularidades de organización de sus propios lenguajes o framework piden(Vease por ejemplo Angular).

@@ -1,0 +1,5 @@
+-Etiquetas descriptivas
+
+-Variables descriptivas
+
+-Comentarios en el código

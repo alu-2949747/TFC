@@ -1,0 +1,18 @@
+- Tengo que esconder los botones en función de estar iniciada la sesión de usuario o no
+
+- Tengo que comprobar los datos que se pasan a la encuesta, hacer fetch con el correo para ver si está usado (también tengo que mirar como se 
+comprueba que un email es válido o no, respecto a si existe o no. No lo voy a implementar, pero, puedo apuntarlo en la documentación)
+
+- Por ahora tengo que pensar que necesito más en la página.
+
+-Dejo apuntado para documentación que mi forma de comprobar el id puede llevar a vulnerabilidades respecto a la cookies, mi inicio de sesión 
+puede ser robado con la cookies. Señalar que si las web no tienen blindado la forma de inicio de sesión pueden filtrar el inicio de sesión con las 
+cookies y esto es especialmente grave si la web muestra información sensible.
+
+
+-La idea sería montar todo lo de js y crear placeholder de los datos, una vez comprobado que todo funciona se puede terminar todo lo de servidor y crear 
+maquina virtual para hacer las pruebas de que todo funciona.
+
+
+
+

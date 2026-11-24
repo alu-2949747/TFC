@@ -1,0 +1,13 @@
+Las primeras pruebas solo contemplan html y fetch, dado que estas no necesitan ningún tipo de preparación para comprobar su funcionalidad. 
+Los datos que deberían venir de los fetch los añadiré con datos planos que luego serán eliminados en cuanto termine las pruebas de las funcionalidades
+de js.
+
+Lo idóneo sería utilizar algún tipo de control de versiones, algo muy utilizado en entornos de trabajo de proyecto entre más de una persona, ayuda a compartir código y actualizarlo, además de poder mantener y ver las versiones del código de forma más cómoda.
+
+
+git.ignore= Es algo usado en los controles de versiones para mantener código o datos sensibles ocultos. Es algo muy útil que nos ayuda a proteger y mantener datos sensibles desde una configuración
+en vez de revisión constante.
+
+
+
+Trabajar con datos estáticos: Mi intención haciendo pruebas de esta forma es comprobar que la estructura de datos y acciones llevadas por JS son correctas y de esa forma acotar los fallos que puedan dar a la hora de probarlo con el servidor y la base eliminando la parte de JS como posible problema.

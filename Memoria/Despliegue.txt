@@ -1,0 +1,7 @@
+Voy a usar XAMPP y lanzarlo en una maquina virtual.
+
+Voy a hacer un despliegue en local para simular junto con el conjunto de herramientas que me proporciona XAMPP. Por un lado la base de datos y phpMyAdmin que me ayuda a crear y gestionar la base de datos. También los controladores que me permiten usar y probar la parte servidor (PHP). Alojaré el proyecto en la carpeta "htdocs" que es la carpeta por defecto que usa XAMPP para poder levantar proyectos. Mantendré todas las configuraciones por defectos ya que no necesito funcionalidades que necesiten cambiarlas.
+
+
+Debido al redimiento de las maquinas virtuales, al menos en versiones gratuitas o maquinas limitadas en términos de potencia computacional
+voy a usar un distro de Linux (ubuntu LTS 22.04, uso esta versión por su compatibilidad y fiabilidad en las máquinas virtuales que yo he manejado).
