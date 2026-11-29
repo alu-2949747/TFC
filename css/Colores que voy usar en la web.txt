@@ -1,0 +1,4 @@
+EDF1D6 Fondo de la web. También el texto blanco para letras en footer o colores oscuros
+9DC08B Articulos, como el main, tengo que dejar un poco de espacio en el main para que se pueda ver el fondo con otro color
+609966 Color de nav y el footer
+40513B Color de la letra de la web, también puedo hacer botones con esta tonalidad.

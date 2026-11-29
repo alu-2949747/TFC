@@ -1,9 +1,19 @@
+
+w3school:W3Schools. (s. f.). W3Schools Online Web Tutorials. https://www.w3schools.com/
+
+documentación de JS:Mozilla. (s. f.). MDN Web Docs. https://developer.mozilla.org/es/
+
+documentación de PHP:PHP. (s. f.). MDN PHP Docs.https://www.php.net/
+
+MDN contributors, (17 de marzo de 2026) .Regular Expressions. MDN Web Docs. https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Regular_expressions
+
 Alegsa, L. (9 de marzo de 2026). Modelo cliente-servidor: qué es, cómo funciona y ejemplos. AlegsaOnline.com. https://es.alegsaonline.com/art/20972
 
-w3school:
+PHP. (s. f.). Function session destroy MDN PHP Docs. https://www.php.net/manual/es/function.session-destroy.php
 
-documentación de JS:
+Schafer.contact 2(5 de agosto de 2026). Las diez heurísticas de Nielsen. Scribd.com. https://es.scribd.com/document/1078990220/Heuristicas-Nielsen
 
-documentación de PHP:
+SEOPRO Marketing Online (s. f.). Guía de las 10 heurísticas de usabilidad de Nielsen con ejemplos prácticos. seopromarketing.com . https://seopromarketing.online/10-heuristicas-de-usabilidad-de-nielsen
 
-cerrar sesión = https://www.php.net/manual/es/function.session-destroy.php
+
+iconos Iconify. (s. f.). Web for icons. https://icon-sets.iconify.design/

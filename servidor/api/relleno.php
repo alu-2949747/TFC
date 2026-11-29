@@ -14,7 +14,7 @@ $id=(int)$id;
 header('Content-Type: application/json; charset=utf-8');
 
 //Se piden las partes que se van a usar en la plantilla
-$stmt = $mysqli->prepare('SELECT nombre, foto, descripcion, estrellas, humedad FROM plantas WHERE id = ?');
+$stmt = $mysqli->prepare('SELECT nombre, foto, descripcion, estrellas, humedad, creativec FROM plantas2 WHERE id = ?');
 $stmt->bind_param('i', $id);
 $stmt->execute();
 

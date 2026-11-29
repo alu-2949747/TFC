@@ -1,5 +1,8 @@
 Plantas de prueba:
 
+
+INSERT INTO plantas2 (nombre, descripcion, foto, creativec, estrellas, humedad) VALUES ('','','','', )
+
 INSERT INTO plantas (nombre, descripcion, foto, estrellas, humedad) VALUES ('manzano', "Es un árbol de mediano tamaño (4 m de altura), inerme, caducifolio, de copa redondeada abierta y numerosas ramas que se desarrollan casi horizontalmente. El tronco tiene corteza agrietada que se desprende en placas. Las hojas, estipuladas y cortamente pecioladas, son ovaladas, acuminadas u obtusas, de base cuneada o redondeada, generalmente de bordes aserradas pero ocasionalmente sub-enteras, de fuerte color verde y con pubescencia en el envés. Al estrujarlas despiden un agradable aroma.
 
 La inflorescencia es una cima umbeliforme o corimbiforme con 4-8 flores hermafroditas de ovario ínfero, siendo la central la primera en formarse en posición terminal, resultando la más desarrollada y competitiva. A esta se le llama comúnmente «flor reina» y generalmente produce los frutos de mayor tamaño y calidad. Dichas flores son hermafroditas, con un cáliz de cinco sépalos, una corola de 5 pétalos blancos, redondeados, frecuentemente veteados de rojo o rosa, con uña milimétrica y 20 estambres. El manzano florece en primavera antes de la aparición anual de sus hojas. El fruto, la manzana, es un pomo de 30-100 por 35-110 mm, globoso, con restos del cáliz en el ápice, verde, amarillo, rojizo, etc. con semillas de 7-8 por 4 mm. La manzana suele madurar hacia el otoño. La del manzano silvestre se diferencia por un color verde amarillento en su piel y de sabor agrio.", "assets/manzano.jpg", 3, 5)

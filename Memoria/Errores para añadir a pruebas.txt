@@ -1,0 +1,5 @@
+404 por parte de fetch y 500 por parte php siendo el mismo error que es poner mal la dirección de archivo.
+
+Poner mal los campos para hacer select o insert en la base de datos. Error 500, lo he ido resolviendo comprobando los errores de log que tiene xamp para php. Si los errores dan algún problema genérico con la base de datos pruebo a copiar la consulta y pegarla en la base de datos. Si sale bien el problema está en otro sitio, si sale mal es este error con los campos mal puestos.
+
+Error con el fetch. Accede a campos no definidos. Estos errores cambian en función de que hagamos. Un if puede saltar un error si el campo es null, pero, intentar acceder a campos de un objeto que no tiene definidos no hace saltar errores. Al final los problemas con los fetch suelo mirarlos en la pestaña de internet en la herramientas de desarrollador del navegador. Allí busco que ha entregado la parte servidor y valoro los fallos.

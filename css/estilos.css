@@ -1,22 +1,20 @@
-body {background-color: burlywood; min-height: 100vh; display: grid;   grid-template-rows: auto minmax(60vh, 1fr) auto;
+body {background-color: #EDF1D6; min-height: 100vh; display: grid;   grid-template-rows: auto minmax(60vh, 1fr) auto;
 ;}
 .logotipop {display: inline-block;}
-h1,h2,h3 {color: white;}
-p {color: gray;}
+h1,h2,h3 {color: #40513B;}
+p {color: #40513B;}
 .ini {display: inline-block;}
 a {text-decoration: none; color: blue;}
-nav {display: flex; justify-content: space-between;}
-li {color: gray; list-style: none; background-color: blueviolet; 
+nav {display: flex; justify-content: space-between; background-color: #609966; margin-bottom: 3px;}
+li {color: #EDF1D6; list-style: none; background-color: #40513B; 
     border-color: bisque; border-style: solid; border-radius: 3px;}
-li:hover {background-color: darkmagenta;}
+li:hover {background-color: green;}
 #iniciose {text-align: right; padding-right: 20px;}
 .leyenda {padding: 0px;}
 span {margin: 0px;}
-.errornombreycontrasena {color: red;}
-.errorm {color: red;}
-
-
-#fotodeplantilla {width: 300px; height: 300px;}
+#errornombreycontrasena {color: red;}
+#errorm {color: red;}
+main {background-color: #9DC08B;}
 #partearriba {  display: grid;
   grid-template-columns: repeat(2, 1fr); 
   gap: 2rem;
@@ -36,7 +34,7 @@ span {margin: 0px;}
 .tarjeta {
   width: 280px; 
   height: 310px;  
-  background: #fff;
+  background: burlywood;
   border-radius: 12px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
   overflow: hidden;
@@ -56,7 +54,7 @@ span {margin: 0px;}
 }
 
   footer {
-  background-color: #3b2a1e;  
+  background-color: #609966;  
   color: #eee;
   margin-top: 2rem;
 }
@@ -71,19 +69,19 @@ span {margin: 0px;}
 }
 
 .footer-col h3 {
-  color: white;
+  color: #40513B;
   margin-bottom: 0.75rem;
 }
 
 .footer-col p,
 .footer-col address {
-  color: #ccc;
+  color: #40513B;
   font-style: normal; 
   line-height: 1.6;
 }
 
 .footer-col a {
-  color: #d6b4ff;  
+  color: #40513B;  
   text-decoration: none;
 }
 

@@ -10,7 +10,7 @@
 <body>
     <header>
     <nav>
-        <a id="logotipop" href="main.html"><img src="assets/placeholderlogoprincipal.png" alt="saltar a inicio" width="100px" height="100px"></a>
+        <a id="logotipop" href="main.html"><img src="assets/Logotfc.png" alt="saltar a inicio" width="100px" height="100px"></a>
         <ul id="botonesnav">
             <a href="iniciosesion.html"><li>inicio de sesión</li></a>
             <a href="https://www.germigarden.com/es/" target="_blank"><li>comprar</li></a>
@@ -24,15 +24,15 @@
             <form action="servidor/registro.php" method="post" id="enviof">
                 <label for="nombre">nombre de usuario</label>
                 <input type="text" name="nombre">
-                <br>
+                <p>La contraseña debe contener como mínimo una mayúscula y una letra</p>
                 <label for="contrasena">contraseña</label>
-                <input type="password" name="contrasena">
-                <br>
+                <input type="password" name="contrasena" pattern="(?=.*[A-Z])(?=.*\d).{8,}">
+                <br><br>
                 <label for="mail">Email</label>
                 <input type="email" name="mail" id="mmail">
                 <p id="errorm"></p>
                 <br>
-                <input type="submit" id="envio">
+                <input type="submit" id="envio" value="Registrarse">
             </form>
         </article>
     </main>
@@ -40,7 +40,7 @@
     <div class="footer-grid">
 
     <section class="footer-col">
-      <img src="assets/placeholderlogoprincipal.png" alt="Logotipo" id="logotipop" width="100px" height="100px">
+      <img src="assets/Logotfc.png" alt="Logotipo" id="logotipop" width="100px" height="100px">
       <h3>Rincón herbaceo</h3>
       <p>Gabriel Billy Charbi Marín</p>
       <p>Este es un trabajo para mi proyecto final de ciclo</p>

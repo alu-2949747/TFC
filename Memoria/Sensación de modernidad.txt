@@ -1,4 +1,4 @@
-Esto puede que no salga en la documentación final-
+
 
 La idea de modernidad en una web:
 La sensación de que la página sea orgánica, que responda a lo que hace el usuario. Pequeñas animaciones en acciones.
@@ -6,7 +6,5 @@ La idea es que la página parezca visualmente interesante. No sé como valorar q
 una sensación de movimiento, contrario a lo estático. Puedo investigar más este punto para poder añadirlo como parte de la documentación o añadirlo
 simplemente a la página.
 
-
-Sensación de crear animaciones. sobre todo en los fetch donde puede que las acciones no sean inmediatas.
 
 

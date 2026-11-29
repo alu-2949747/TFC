@@ -78,14 +78,19 @@ function cogerDatos() {
     }
 })
     .then(listadePlantas=>{
+        let zona=document.createElement("figure");
+        let creditos=document.createElement("figcaption");
         let fotito=document.createElement("img");
         let titulo=document.createElement("h2");
         titulo.textContent=listadePlantas.nombre;
         nombreplanta.appendChild(titulo);
         fotito.setAttribute("src", listadePlantas.foto);
-        fotito.setAttribute("id", "fotodeplantilla");
+        fotito.setAttribute("id", "fotito");
         fotito.setAttribute("alt", listadePlantas.nombre);
-        fotoplanta.appendChild(fotito);
+        zona.appendChild(fotito);
+        creditos.innerHTML=listadePlantas.creativec;
+        zona.appendChild(creditos);
+        fotoplanta.appendChild(zona);
         descripcionplanta.textContent=listadePlantas.descripcion;
         pintarEstrellas(nombreplanta, listadePlantas.estrellas);
         pintarHumedad(nombreplanta, listadePlantas.humedad);

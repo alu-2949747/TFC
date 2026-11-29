@@ -7,7 +7,7 @@ include "../bdgeneral.php";
 header('Content-Type: application/json; charset=utf-8');
 
 //Se piden las partes que se van a usar en la plantilla
-$stmt = $mysqli->prepare('SELECT id, nombre, foto, descripcion, estrellas, humedad FROM plantas');
+$stmt = $mysqli->prepare('SELECT id, nombre, foto, descripcion, estrellas, humedad FROM plantas2');
 $stmt->execute();
 
 $resultado=$stmt->get_result();
